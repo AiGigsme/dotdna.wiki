@@ -12,3 +12,7 @@ DotDNA controls only what routes through it on machines you operate — your age
 - [[How-DotDNA-Works]] — dots, policy decisions, the ledger, how programs opt in
 
 Source and canonical description: https://github.com/AiGigsme/dotdna (README.md, `docs/BLUEPRINT.md`)
+
+## Screenshots
+
+![DotDNA dashboard](https://raw.githubusercontent.com/AiGigsme/dotdna/main/assets/dashboard.jpg)
